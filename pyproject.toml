@@ -1,0 +1,9 @@
+[project]
+name = "pipe-data-eng"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12.3"
+dependencies = [
+    "pandas>=2.3.3",
+]
